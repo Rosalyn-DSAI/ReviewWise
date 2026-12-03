@@ -1,4 +1,3 @@
-# Streamlit configuration for the ReviewWise application.
 [theme]
 base = "light"
 primaryColor = "#087F8C"
