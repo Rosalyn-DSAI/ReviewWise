@@ -1,4 +1,4 @@
-# Python, editor and local secrets
+# Python, editor and local secrets 
 .venv/
 __pycache__/
 *.py[cod]
