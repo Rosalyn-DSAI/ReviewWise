@@ -1,3 +1,3 @@
-# Complete local application: API, classifier, graph, UI and API test dependencies. 
+# Complete local application: API, classifier, graph, UI and API test dependencies.
 -r requirements-api.txt
 -r requirements-frontend.txt
