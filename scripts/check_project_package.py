@@ -1,4 +1,4 @@
-"""Read-only release checks. Standard library only; no model loading or API calls.
+"""Read-only release checks. Standard library only; no model loading or API calls. 
 
 Run before launching the application: python -m scripts.check_project_package
 The mutable live database is deliberately excluded from the release checksum file.
