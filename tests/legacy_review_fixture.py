@@ -1,4 +1,4 @@
-"""Test-only fixture for historical databases that already contain revisions."""
+"""Test-only fixture for historical databases that already contain revisions.""" 
 from contextlib import closing
 from datetime import datetime, timezone
 from uuid import uuid4
