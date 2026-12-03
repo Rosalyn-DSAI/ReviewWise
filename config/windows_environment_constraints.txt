@@ -1,4 +1,4 @@
-# Observed Windows .venv package versions, recorded from the application environment.
+# Observed Windows .venv package versions, recorded from the application environment. 
 # Constraints, not a cross-platform lockfile; optional: pip install -r requirements-app.txt -c config/windows_environment_constraints.txt
 Jinja2==3.1.6
 MarkupSafe==3.0.4
