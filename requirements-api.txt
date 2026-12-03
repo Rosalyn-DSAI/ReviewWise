@@ -1,4 +1,4 @@
-# ReviewWise API: install from the repository root.
+# ReviewWise API: install from the repository root. 
 # Builds on the previously created requirements.txt inference dependencies.
 -r requirements.txt
 fastapi>=0.115,<1
