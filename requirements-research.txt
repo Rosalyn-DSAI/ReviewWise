@@ -1,4 +1,4 @@
-# Install only when reproducing the training/EDA notebooks.
+# Install only when reproducing the training/EDA notebooks. 
 -r requirements.txt
 pandas>=2.2,<4
 datasets>=4,<6
