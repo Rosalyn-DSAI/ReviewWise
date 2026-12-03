@@ -1,0 +1,53 @@
+{
+  "model": "provisional-mlp-chi2-5000",
+  "split": "test",
+  "language_filter": "none",
+  "reviews": 973,
+  "products": 689,
+  "label_mapping": {
+    "negative": "1\u20132 stars",
+    "positive": "4\u20135 stars"
+  },
+  "accuracy": 0.920863309352518,
+  "macro_f1": 0.8933801816725084,
+  "per_class": {
+    "negative": {
+      "precision": 0.8445378151260504,
+      "recall": 0.8340248962655602,
+      "f1-score": 0.8392484342379958,
+      "support": 241.0
+    },
+    "positive": {
+      "precision": 0.9455782312925171,
+      "recall": 0.9494535519125683,
+      "f1-score": 0.9475119291070211,
+      "support": 732.0
+    }
+  },
+  "confusion_matrix_label_order": [
+    "negative",
+    "positive"
+  ],
+  "confusion_matrix": [
+    [
+      201,
+      40
+    ],
+    [
+      37,
+      695
+    ]
+  ],
+  "input_sha256": {
+    "all_beauty_sentiment_candidates.csv": "088b80c895a7b7a75403fa66abe7a02718d0b587b7eb8c18b23b0d68bf8ad302",
+    "all_beauty_split_manifest_provisional.csv": "38de0b382fac9b368803060d9a3a47400b8f54904c8c9c2e5da909925854cbad"
+  },
+  "python_version": "3.11.9",
+  "package_versions": {
+    "torch": "2.15.0",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1"
+  }
+}

@@ -1,0 +1,3 @@
+﻿product_id,review_text,product_name,review_id,rating,date
+DEMO002,The pump is easy to use.,Demo Shampoo,DEMO2-R1,,2026-11-19
+DEMO002,The pump broke after one day.,Demo Shampoo,DEMO2-R2,1,2026-11-18

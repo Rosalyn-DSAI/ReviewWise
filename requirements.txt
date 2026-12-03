@@ -1,0 +1,6 @@
+# ReviewWise saved-model inference (Python 3.11).
+# Compatible-version bounds; see docs/reference/REPRODUCIBLE_RUN.md for exact
+# environment snapshot and model-artifact integrity requirements.
+torch>=2.4,<3
+scikit-learn>=1.5,<2
+joblib>=1.4,<2

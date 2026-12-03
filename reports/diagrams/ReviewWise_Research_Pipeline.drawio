@@ -1,0 +1,191 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Research pipeline" id="uF_9KLXMeLVn19X1kQtm">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" background="light-dark(#FFFFFF,#FFFFFF)" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="RhCE1m1W_ODTs8t1PznZ-1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=30;fontColor=#173649;fontStyle=1;whiteSpace=wrap;" value="ReviewWise | Complete Research Pipeline" vertex="1">
+          <mxGeometry height="38" width="1000" x="40" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="RhCE1m1W_ODTs8t1PznZ-2" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#53636D;fontStyle=0;whiteSpace=wrap;" value="Binary sentiment classification: from sampled customer reviews to evaluated local inference" vertex="1">
+          <mxGeometry height="25" width="1000" x="40" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="RhCE1m1W_ODTs8t1PznZ-3" parent="1" style="rounded=1;arcSize=3;html=1;fillColor=#F3F6F7;strokeColor=#D1DBDF;strokeWidth=1.4;movable=1;" value="" vertex="1">
+          <mxGeometry height="234" width="1020" x="30" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="RhCE1m1W_ODTs8t1PznZ-4" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#315E91;fontStyle=1;whiteSpace=wrap;" value="01  DATASET EXPLORATION&amp;nbsp; /  NOTEBOOK 1" vertex="1">
+          <mxGeometry height="24" width="980" x="50" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="RhCE1m1W_ODTs8t1PznZ-5" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#A9B8C0;strokeWidth=1.5;fontFamily=Arial;align=center;verticalAlign=middle;spacing=6;" value="&lt;div style=&quot;font-size:17px;color:#173649;&quot;&gt;&lt;b&gt;Amazon Reviews 2023 · All_Beauty&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35;&quot;&gt;701,528 source records scanned  |  Reservoir sample: 10,000 reviews  |  Seed 42&lt;/div&gt;" vertex="1">
+          <mxGeometry height="68" width="950" x="65" y="147" as="geometry" />
+        </mxCell>
+        <mxCell id="RhCE1m1W_ODTs8t1PznZ-6" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#A9B8C0;strokeWidth=1.5;fontFamily=Arial;align=center;verticalAlign=middle;spacing=6;" value="&lt;div style=&quot;font-size:17px;color:#173649;&quot;&gt;&lt;b&gt;Dataset exploration and source verification&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35;&quot;&gt;Rating balance · review length · product distribution · text validity · language assessment&lt;/div&gt;" vertex="1">
+          <mxGeometry height="68" width="950" x="65" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="RhCE1m1W_ODTs8t1PznZ-7" edge="1" parent="1" source="RhCE1m1W_ODTs8t1PznZ-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#52616B;strokeWidth=1.8;endArrow=block;endFill=1;exitX=0.5;exitY=1.0;entryX=0.5;entryY=0.0;" target="RhCE1m1W_ODTs8t1PznZ-6">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RhCE1m1W_ODTs8t1PznZ-8" parent="1" style="rounded=1;arcSize=3;html=1;fillColor=#F0F4FA;strokeColor=#B9C9DF;strokeWidth=1.4;movable=1;" value="" vertex="1">
+          <mxGeometry height="627" width="1020" x="30" y="354" as="geometry" />
+        </mxCell>
+        <mxCell id="RhCE1m1W_ODTs8t1PznZ-9" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#315E91;fontStyle=1;whiteSpace=wrap;" value="02  PREPROCESSING &amp;amp; MODEL DEVELOPMENT  /  NOTEBOOK 2" vertex="1">
+          <mxGeometry height="25" width="980" x="50" y="363" as="geometry" />
+        </mxCell>
+        <mxCell id="RhCE1m1W_ODTs8t1PznZ-10" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#A9B8C0;strokeWidth=1.5;fontFamily=Arial;align=center;verticalAlign=middle;spacing=6;" value="&lt;div style=&quot;font-size:17px;color:#173649;&quot;&gt;&lt;b&gt;Binary sentiment candidates: 9,210 reviews&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35;&quot;&gt;1–2 stars → negative (0)  |  4–5 stars → positive (1)  |  790 excluded&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35;&quot;&gt;Decode HTML entities, replace HTML break tags, normalize whitespace; retain alphabetic text&lt;/div&gt;" vertex="1">
+          <mxGeometry height="79" width="950" x="65" y="398" as="geometry" />
+        </mxCell>
+        <mxCell id="RhCE1m1W_ODTs8t1PznZ-11" edge="1" parent="1" source="RhCE1m1W_ODTs8t1PznZ-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#52616B;strokeWidth=1.8;endArrow=block;endFill=1;exitX=0.5;exitY=1.0;entryX=0.5;entryY=0.0;" target="RhCE1m1W_ODTs8t1PznZ-10">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RhCE1m1W_ODTs8t1PznZ-12" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#A9B8C0;strokeWidth=1.5;fontFamily=Arial;align=center;verticalAlign=middle;spacing=6;" value="&lt;div style=&quot;font-size:17px;color:#173649;&quot;&gt;&lt;b&gt;GroupShuffleSplit · parent_asin · seed 42&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35;&quot;&gt;Disjoint product groups; approximate 80 / 10 / 10 group split&lt;/div&gt;" vertex="1">
+          <mxGeometry height="62" width="950" x="65" y="499" as="geometry" />
+        </mxCell>
+        <mxCell id="RhCE1m1W_ODTs8t1PznZ-13" edge="1" parent="1" source="RhCE1m1W_ODTs8t1PznZ-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#52616B;strokeWidth=1.8;endArrow=block;endFill=1;exitX=0.5;exitY=1.0;entryX=0.5;entryY=0.0;" target="RhCE1m1W_ODTs8t1PznZ-12">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RhCE1m1W_ODTs8t1PznZ-14" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9EB5D0;strokeWidth=1.5;fontFamily=Arial;align=center;verticalAlign=middle;spacing=6;" value="&lt;div style=&quot;font-size:17px;color:#173649;&quot;&gt;&lt;b&gt;Training&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35;&quot;&gt;7,305 reviews · 5,506 product groups&lt;/div&gt;" vertex="1">
+          <mxGeometry height="65" width="570" x="65" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="RhCE1m1W_ODTs8t1PznZ-15" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9EB5D0;strokeWidth=1.5;fontFamily=Arial;align=center;verticalAlign=middle;spacing=6;" value="&lt;div style=&quot;font-size:17px;color:#173649;&quot;&gt;&lt;b&gt;Validation&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35;&quot;&gt;932 reviews&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35;&quot;&gt;689 groups&lt;/div&gt;" vertex="1">
+          <mxGeometry height="65" width="165" x="655" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="RhCE1m1W_ODTs8t1PznZ-16" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFF5F5;strokeColor=#C88790;strokeWidth=1.5;fontFamily=Arial;align=center;verticalAlign=middle;spacing=6;" value="&lt;div style=&quot;font-size:17px;color:#A34B55;&quot;&gt;&lt;b&gt;Held-out test&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35;&quot;&gt;973 reviews&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35;&quot;&gt;689 groups&lt;/div&gt;" vertex="1">
+          <mxGeometry height="65" width="175" x="840" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="RhCE1m1W_ODTs8t1PznZ-17" edge="1" parent="1" source="RhCE1m1W_ODTs8t1PznZ-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#52616B;strokeWidth=1.8;endArrow=block;endFill=1;exitX=0.3;exitY=1.0;entryX=0.5;entryY=0.0;" target="RhCE1m1W_ODTs8t1PznZ-14">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RhCE1m1W_ODTs8t1PznZ-18" edge="1" parent="1" source="RhCE1m1W_ODTs8t1PznZ-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#52616B;strokeWidth=1.8;endArrow=block;endFill=1;exitX=0.7078947368421052;exitY=1.0;entryX=0.5;entryY=0.0;" target="RhCE1m1W_ODTs8t1PznZ-15">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RhCE1m1W_ODTs8t1PznZ-19" edge="1" parent="1" source="RhCE1m1W_ODTs8t1PznZ-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#52616B;strokeWidth=1.8;endArrow=block;endFill=1;exitX=0.9078947368421053;exitY=1.0;entryX=0.5;entryY=0.0;" target="RhCE1m1W_ODTs8t1PznZ-16">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RhCE1m1W_ODTs8t1PznZ-20" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#A9B8C0;strokeWidth=1.5;fontFamily=Arial;align=center;verticalAlign=middle;spacing=6;" value="&lt;div style=&quot;font-size:17px;color:#173649;&quot;&gt;&lt;b&gt;TF-IDF features&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35;&quot;&gt;Training-fitted unigrams + bigrams&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35;&quot;&gt;Full 20,000 / Chi2 2,000 / 5,000&lt;/div&gt;" vertex="1">
+          <mxGeometry height="78" width="330" x="65" y="685" as="geometry" />
+        </mxCell>
+        <mxCell id="RhCE1m1W_ODTs8t1PznZ-21" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#A9B8C0;strokeWidth=1.5;fontFamily=Arial;align=center;verticalAlign=middle;spacing=6;" value="&lt;div style=&quot;font-size:17px;color:#173649;&quot;&gt;&lt;b&gt;Token sequences&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35;&quot;&gt;Training vocabulary&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35;&quot;&gt;Vocab: 5,701 · max 104 tokens&lt;/div&gt;" vertex="1">
+          <mxGeometry height="78" width="220" x="415" y="685" as="geometry" />
+        </mxCell>
+        <mxCell id="RhCE1m1W_ODTs8t1PznZ-22" edge="1" parent="1" source="RhCE1m1W_ODTs8t1PznZ-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#52616B;strokeWidth=1.8;endArrow=block;endFill=1;exitX=0.2894736842105263;exitY=1.0;entryX=0.5;entryY=0.0;" target="RhCE1m1W_ODTs8t1PznZ-20">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RhCE1m1W_ODTs8t1PznZ-23" edge="1" parent="1" source="RhCE1m1W_ODTs8t1PznZ-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#52616B;strokeWidth=1.8;endArrow=block;endFill=1;exitX=0.8070175438596491;exitY=1.0;entryX=0.5;entryY=0.0;" target="RhCE1m1W_ODTs8t1PznZ-21">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RhCE1m1W_ODTs8t1PznZ-24" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#A9B8C0;strokeWidth=1.5;fontFamily=Arial;align=center;verticalAlign=middle;spacing=6;" value="&lt;div style=&quot;font-size:15px;color:#173649;&quot;&gt;&lt;b&gt;Logistic Regression&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35;&quot;&gt;Full TF-IDF&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35;&quot;&gt;Baseline&lt;/div&gt;" vertex="1">
+          <mxGeometry height="88" width="155" x="65" y="789" as="geometry" />
+        </mxCell>
+        <mxCell id="RhCE1m1W_ODTs8t1PznZ-25" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#A9B8C0;strokeWidth=1.5;fontFamily=Arial;align=center;verticalAlign=middle;spacing=6;" value="&lt;div style=&quot;font-size:17px;color:#173649;&quot;&gt;&lt;b&gt;3 MLP variants&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35;&quot;&gt;64 hidden units&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35;&quot;&gt;ReLU · dropout 0.3&lt;/div&gt;" vertex="1">
+          <mxGeometry height="88" width="160" x="235" y="789" as="geometry" />
+        </mxCell>
+        <mxCell id="RhCE1m1W_ODTs8t1PznZ-26" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#A9B8C0;strokeWidth=1.5;fontFamily=Arial;align=center;verticalAlign=middle;spacing=6;" value="&lt;div style=&quot;font-size:17px;color:#173649;&quot;&gt;&lt;b&gt;Embedding LSTM&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35;&quot;&gt;64-d embeddings&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35;&quot;&gt;64 hidden units · dropout 0.3&lt;/div&gt;" vertex="1">
+          <mxGeometry height="88" width="220" x="415" y="789" as="geometry" />
+        </mxCell>
+        <mxCell id="RhCE1m1W_ODTs8t1PznZ-27" edge="1" parent="1" source="RhCE1m1W_ODTs8t1PznZ-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#52616B;strokeWidth=1.8;endArrow=block;endFill=1;exitX=0.23484848484848486;exitY=1.0;entryX=0.5;entryY=0.0;" target="RhCE1m1W_ODTs8t1PznZ-24">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RhCE1m1W_ODTs8t1PznZ-28" edge="1" parent="1" source="RhCE1m1W_ODTs8t1PznZ-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#52616B;strokeWidth=1.8;endArrow=block;endFill=1;exitX=0.7575757575757576;exitY=1.0;entryX=0.5;entryY=0.0;" target="RhCE1m1W_ODTs8t1PznZ-25">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RhCE1m1W_ODTs8t1PznZ-29" edge="1" parent="1" source="RhCE1m1W_ODTs8t1PznZ-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#52616B;strokeWidth=1.8;endArrow=block;endFill=1;exitX=0.5;exitY=1.0;entryX=0.5;entryY=0.0;" target="RhCE1m1W_ODTs8t1PznZ-26">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RhCE1m1W_ODTs8t1PznZ-30" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#7294BD;strokeWidth=1.5;fontFamily=Arial;align=center;verticalAlign=middle;spacing=6;" value="&lt;div style=&quot;font-size:17px;color:#173649;&quot;&gt;&lt;b&gt;Validation comparison · select by macro-F1&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35;&quot;&gt;MLP/LSTM: best validation checkpoint; accuracy and per-class recall also compared&lt;/div&gt;" vertex="1">
+          <mxGeometry height="56" width="755" x="65" y="905" as="geometry" />
+        </mxCell>
+        <mxCell id="RhCE1m1W_ODTs8t1PznZ-31" edge="1" parent="1" source="RhCE1m1W_ODTs8t1PznZ-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#52616B;strokeWidth=1.8;endArrow=block;endFill=1;exitX=0.5;exitY=1.0;entryX=0.10264900662251655;entryY=0.0;" target="RhCE1m1W_ODTs8t1PznZ-30">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RhCE1m1W_ODTs8t1PznZ-32" edge="1" parent="1" source="RhCE1m1W_ODTs8t1PznZ-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#52616B;strokeWidth=1.8;endArrow=block;endFill=1;exitX=0.5;exitY=1.0;entryX=0.33112582781456956;entryY=0.0;" target="RhCE1m1W_ODTs8t1PznZ-30">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RhCE1m1W_ODTs8t1PznZ-33" edge="1" parent="1" source="RhCE1m1W_ODTs8t1PznZ-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#52616B;strokeWidth=1.8;endArrow=block;endFill=1;exitX=0.5;exitY=1.0;entryX=0.609271523178808;entryY=0.0;" target="RhCE1m1W_ODTs8t1PznZ-30">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RhCE1m1W_ODTs8t1PznZ-34" edge="1" parent="1" source="RhCE1m1W_ODTs8t1PznZ-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#52616B;strokeWidth=1.8;endArrow=block;endFill=1;exitX=0.5;exitY=1.0;entryX=0.890728476821192;entryY=0.0;" target="RhCE1m1W_ODTs8t1PznZ-30">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RhCE1m1W_ODTs8t1PznZ-35" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#E8F5F2;strokeColor=#63A49A;strokeWidth=1.5;fontFamily=Arial;align=center;verticalAlign=middle;spacing=6;" value="&lt;div style=&quot;color: rgb(35, 127, 117);&quot;&gt;&lt;b style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 17px;&quot;&gt;Selected model: Chi2&lt;/span&gt;&lt;span style=&quot;font-size: 17px;&quot;&gt;-5000 MLP&lt;/span&gt;&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size: 14px; color: rgb(83, 99, 109); line-height: 1.35;&quot;&gt;Validation accuracy 92.38%  ·  Macro-F1 0.8892&lt;/div&gt;&lt;div style=&quot;font-size: 14px; color: rgb(83, 99, 109); line-height: 1.35;&quot;&gt;Saved TF-IDF vectorizer, chi-square selector and PyTorch checkpoint&lt;/div&gt;" vertex="1">
+          <mxGeometry height="75" width="755" x="65" y="1005" as="geometry" />
+        </mxCell>
+        <mxCell id="RhCE1m1W_ODTs8t1PznZ-36" edge="1" parent="1" source="RhCE1m1W_ODTs8t1PznZ-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#52616B;strokeWidth=1.8;endArrow=block;endFill=1;exitX=0.5;exitY=1.0;entryX=0.5;entryY=0.0;" target="RhCE1m1W_ODTs8t1PznZ-35">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RhCE1m1W_ODTs8t1PznZ-37" parent="1" style="rounded=1;arcSize=3;html=1;fillColor=#F3F6F7;strokeColor=#D1DBDF;strokeWidth=1.4;movable=1;" value="" vertex="1">
+          <mxGeometry height="180" width="1020" x="30" y="1100" as="geometry" />
+        </mxCell>
+        <mxCell id="RhCE1m1W_ODTs8t1PznZ-38" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#315E91;fontStyle=1;whiteSpace=wrap;" value="03  HELD-OUT EVALUATION  /  NOTEBOOK 3" vertex="1">
+          <mxGeometry height="25" width="980" x="50" y="1109" as="geometry" />
+        </mxCell>
+        <mxCell id="RhCE1m1W_ODTs8t1PznZ-39" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#9EB5D0;strokeWidth=1.5;fontFamily=Arial;align=center;verticalAlign=middle;spacing=6;" value="&lt;div style=&quot;font-size:17px;color:#173649;&quot;&gt;&lt;b&gt;Final evaluation · 973 reviews&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35;&quot;&gt;Accuracy 92.09%  |  Macro-F1 0.8934&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35;&quot;&gt;896 correct · 77 errors against rating-derived labels&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35;&quot;&gt;Precision, recall, F1 and confusion matrix&lt;/div&gt;" vertex="1">
+          <mxGeometry height="115" width="580" x="65" y="1144" as="geometry" />
+        </mxCell>
+        <mxCell id="RhCE1m1W_ODTs8t1PznZ-40" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#A9B8C0;strokeWidth=1.5;fontFamily=Arial;align=center;verticalAlign=middle;spacing=6;" value="&lt;div style=&quot;font-size:17px;color:#173649;&quot;&gt;&lt;b&gt;Error analysis&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35;&quot;&gt;20 annotated misclassifications&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35;&quot;&gt;12 mixed sentiment cases&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35;&quot;&gt;Limitations and representative examples&lt;/div&gt;" vertex="1">
+          <mxGeometry height="115" width="335" x="680" y="1144" as="geometry" />
+        </mxCell>
+        <mxCell id="RhCE1m1W_ODTs8t1PznZ-41" edge="1" parent="1" source="RhCE1m1W_ODTs8t1PznZ-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#52616B;strokeWidth=1.8;endArrow=block;endFill=1;exitX=0.5496688741721855;exitY=1.0;entryX=0.7155172413793104;entryY=0.0;" target="RhCE1m1W_ODTs8t1PznZ-39">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RhCE1m1W_ODTs8t1PznZ-42" edge="1" parent="1" source="RhCE1m1W_ODTs8t1PznZ-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#52616B;strokeWidth=1.8;endArrow=block;endFill=1;exitX=0.5;exitY=1.0;entryX=0.9224137931034483;entryY=0.0;dashed=1;" target="RhCE1m1W_ODTs8t1PznZ-39">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="927.5" y="1090" />
+              <mxPoint x="600" y="1090" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RhCE1m1W_ODTs8t1PznZ-43" edge="1" parent="1" source="RhCE1m1W_ODTs8t1PznZ-39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#52616B;strokeWidth=1.8;endArrow=block;endFill=1;exitX=1.0;exitY=0.5;entryX=0.0;entryY=0.5;" target="RhCE1m1W_ODTs8t1PznZ-40">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RhCE1m1W_ODTs8t1PznZ-44" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#E8F5F2;strokeColor=#63A49A;strokeWidth=1.5;fontFamily=Arial;align=center;verticalAlign=middle;spacing=6;" value="&lt;div style=&quot;font-size:17px;color:#237F75;&quot;&gt;&lt;b&gt;Application integration · local sentiment inference&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35;&quot;&gt;FastAPI loads the saved pipeline → Streamlit product sentiment analysis; no retraining&lt;/div&gt;" vertex="1">
+          <mxGeometry height="65" width="950" x="65" y="1304" as="geometry" />
+        </mxCell>
+        <mxCell id="RhCE1m1W_ODTs8t1PznZ-45" edge="1" parent="1" source="RhCE1m1W_ODTs8t1PznZ-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#52616B;strokeWidth=1.8;endArrow=block;endFill=1;exitX=0.0;exitY=0.5;entryX=0.0;entryY=0.5;" target="RhCE1m1W_ODTs8t1PznZ-44">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="15" y="1042.5" />
+              <mxPoint x="15" y="1336.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

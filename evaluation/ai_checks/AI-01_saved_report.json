@@ -1,0 +1,206 @@
+﻿{
+    "ai_assistance":  {
+                          "draft_generated":  true,
+                          "drafts":  [
+                                         {
+                                             "draft":  {
+                                                           "experience":  {
+                                                                              "AB23-45bc8ba8264e063d8472":  "favorable",
+                                                                              "AB23-67ac93c4b85c1c4f5f10":  "unfavorable"
+                                                                          },
+                                                           "final_answer":  "Reviewer AB23-45bc8ba8264e063d8472 likes the pump for easy dispensing, while reviewer AB23-67ac93c4b85c1c4f5f10 reports having a defective pump that makes getting product out inconvenient.",
+                                                           "findings":  [
+                                                                            {
+                                                                                "excerpt":  "I like the pump so I can easily get the amount I need and no need to open a lid and close.",
+                                                                                "review_id":  "AB23-45bc8ba8264e063d8472",
+                                                                                "statement":  "Reviewer likes the pump for easy dispensing without opening and closing a lid."
+                                                                            },
+                                                                            {
+                                                                                "excerpt":  "my product has a defective pump causing it to be very inconvenient to get out of the bottle.",
+                                                                                "review_id":  "AB23-67ac93c4b85c1c4f5f10",
+                                                                                "statement":  "Reviewer experienced a defective pump that makes getting product out of the bottle very inconvenient."
+                                                                            }
+                                                                        ],
+                                                           "model":  "gemini-3.5-flash-lite",
+                                                           "rationale":  "The supplied reviews directly discuss experiences with the pump, with one reviewer liking its convenience and the other reporting a defective pump.",
+                                                           "relevance":  {
+                                                                             "AB23-45bc8ba8264e063d8472":  "relevant",
+                                                                             "AB23-67ac93c4b85c1c4f5f10":  "relevant"
+                                                                         },
+                                                           "sufficiency":  "sufficient"
+                                                       },
+                                             "draft_id":  "AID-05f3487fd2904d8f88fefbdebc96b0bf",
+                                             "generated_at":  "2026-11-20T15:22:14.525674+00:00",
+                                             "investigation_id":  "I-d03e4d4e03e949bf9b41aa19cbb45860",
+                                             "model":  "gemini-3.5-flash-lite"
+                                         }
+                                     ],
+                          "generated_draft_ids":  [
+                                                      "AID-05f3487fd2904d8f88fefbdebc96b0bf"
+                                                  ],
+                          "human_confirmation_required":  true,
+                          "prefill_used":  true,
+                          "prefilled_draft_ids":  [
+                                                      "AID-05f3487fd2904d8f88fefbdebc96b0bf"
+                                                  ],
+                          "usage_basis":  "prefill_action_reported_by_frontend"
+                      },
+    "answer":  {
+                   "author":  "human_reviewer_with_ai_prefill",
+                   "citation_review_pks":  [
+                                               "R-dfd8bfb97a6a59928d266d54ca2cf712",
+                                               "R-8ad805da0daa417796987f230e7569bf"
+                                           ],
+                   "text":  "Reviewer AB23-45bc8ba8264e063d8472 likes the pump for easy dispensing, while reviewer AB23-67ac93c4b85c1c4f5f10 reports having a defective pump that makes getting product out inconvenient."
+               },
+    "assessment_status":  "human_reviewed",
+    "batch_id":  "B-2fef27f6ddf58b30f532d9ceb3d1d7d8",
+    "dataset_id":  "D-2fef27f6ddf58b30f532d9ceb3d1d7d8",
+    "evidence":  [
+                     {
+                         "batch_id":  "B-2fef27f6ddf58b30f532d9ceb3d1d7d8",
+                         "dataset_id":  "D-2fef27f6ddf58b30f532d9ceb3d1d7d8",
+                         "human_assessment":  {
+                                                  "excerpt":  "I like the pump so I can easily get the amount I need and no need to open a lid and close.",
+                                                  "experience":  "favorable",
+                                                  "note":  "Reviewer likes the pump for easy dispensing without opening and closing a lid.",
+                                                  "relevance":  "relevant",
+                                                  "review_pk":  "R-dfd8bfb97a6a59928d266d54ca2cf712"
+                                              },
+                         "matched_terms":  [
+                                               "pump"
+                                           ],
+                         "parent_asin":  "B012Q9NGE4",
+                         "product_pk":  "P-36c47640a0db6dcc542bb8135c0d22cb",
+                         "retrieval_rank":  1,
+                         "review_id":  "AB23-45bc8ba8264e063d8472",
+                         "review_pk":  "R-dfd8bfb97a6a59928d266d54ca2cf712",
+                         "review_text":  "Wonderful fresh scent.  My husband actually used this shampoo the day in came in the mail, before I got home from work.  I could smell it when I got home on him and it smelled wonderful.  It left his hair soft and nice looking.\u003cbr /\u003eI used it the next morning on my hair.  I have long hair that is bleached, dry and frizzy at times.  First of all, I like the pump so I can easily get the amount I need and no need to open a lid and close.  I used more than the recommended pea size amount, because I have alot of hair.  It does not suds very much, but I believe that is because it is sulfate free.  So that is a good thing.  :)  I used only the shampoo, no conditioner afterwards.  I let my hair dry naturally.  I straightened as normal and you can see a picture below.  My hair is soft, tangle free, and has a nice shine.  I am very pleased with the product.\u003cbr /\u003eI received a sample product for testing purposed and I am basing my review on that testing.",
+                         "score":  1,
+                         "source_dataset":  "Amazon-Reviews-2023/All_Beauty/reservoir_sample_10000",
+                         "source_row":  2148
+                     },
+                     {
+                         "batch_id":  "B-2fef27f6ddf58b30f532d9ceb3d1d7d8",
+                         "dataset_id":  "D-2fef27f6ddf58b30f532d9ceb3d1d7d8",
+                         "human_assessment":  {
+                                                  "excerpt":  "my product has a defective pump causing it to be very inconvenient to get out of the bottle.",
+                                                  "experience":  "unfavorable",
+                                                  "note":  "Reviewer experienced a defective pump that makes getting product out of the bottle very inconvenient.",
+                                                  "relevance":  "relevant",
+                                                  "review_pk":  "R-8ad805da0daa417796987f230e7569bf"
+                                              },
+                         "matched_terms":  [
+                                               "pump"
+                                           ],
+                         "parent_asin":  "B012Q9NGE4",
+                         "product_pk":  "P-36c47640a0db6dcc542bb8135c0d22cb",
+                         "retrieval_rank":  2,
+                         "review_id":  "AB23-67ac93c4b85c1c4f5f10",
+                         "review_pk":  "R-8ad805da0daa417796987f230e7569bf",
+                         "review_text":  "Shampoo works well however my product has a defective pump causing it to be very inconvenient to get out of the bottle.",
+                         "score":  1,
+                         "source_dataset":  "Amazon-Reviews-2023/All_Beauty/reservoir_sample_10000",
+                         "source_row":  6895
+                     }
+                 ],
+    "evidence_sufficiency":  {
+                                 "assessed_by":  "human_reviewer",
+                                 "rationale":  "The supplied reviews directly discuss experiences with the pump, with one reviewer liking its convenience and the other reporting a defective pump.",
+                                 "scope":  "returned_evidence_only",
+                                 "status":  "sufficient"
+                             },
+    "experience_comparison":  {
+                                  "basis":  "human_labels_on_relevant_returned_reviews",
+                                  "counts":  {
+                                                 "favorable":  1,
+                                                 "mixed":  0,
+                                                 "neutral":  0,
+                                                 "not_assessed":  0,
+                                                 "unfavorable":  1
+                                             },
+                                  "differing_experience_labels":  true,
+                                  "interpretation":  "Different experience labels are not verified logical contradictions or defects."
+                              },
+    "investigation_id":  "I-d03e4d4e03e949bf9b41aa19cbb45860",
+    "investigation_trace":  [
+                                "validate_scope",
+                                "retrieve_reviews",
+                                "prepare_evidence_preview"
+                            ],
+    "limitations":  [
+                        "A human submitted the final judgments. Optional AI drafts and reported prefill usage are recorded separately; manual copying and edits are not automatically inferred.",
+                        "Only the returned source examples were assessed; relevant reviews may have been missed or excluded by limit.",
+                        "Source excerpt containment and scope are checked; semantic support and factual truth are not automatically verified.",
+                        "Counts are not complaint prevalence, verified defects, causal findings or full Amazon history.",
+                        "This report is not task approval. No business task is created. No reviewer authentication is implemented.",
+                        "The report refers to the saved investigation snapshot, not a fresh scan of live source data."
+                    ],
+    "llm_used":  true,
+    "parent_asin":  "B012Q9NGE4",
+    "product_pk":  "P-36c47640a0db6dcc542bb8135c0d22cb",
+    "question":  "pump",
+    "report_trace":  [
+                         "validate_report_evidence",
+                         "record_human_evidence_assessment",
+                         "assemble_structured_report"
+                     ],
+    "report_type":  "deterministic_evidence_report",
+    "report_version":  "human-reviewed-extractive-report-v2",
+    "retrieval_attempts":  [
+                               {
+                                   "attempt":  1,
+                                   "batch_id":  "B-2fef27f6ddf58b30f532d9ceb3d1d7d8",
+                                   "dataset_id":  "D-2fef27f6ddf58b30f532d9ceb3d1d7d8",
+                                   "keywords":  [
+                                                    "pump"
+                                                ],
+                                   "matched_reviews":  2,
+                                   "product_pk":  "P-36c47640a0db6dcc542bb8135c0d22cb",
+                                   "query":  "pump",
+                                   "returned_reviews":  2,
+                                   "searched_reviews":  14
+                               }
+                           ],
+    "sentiment":  {
+                      "scope":  "returned_evidence_only",
+                      "status":  "not_requested"
+                  },
+    "source_dataset":  "Amazon-Reviews-2023/All_Beauty/reservoir_sample_10000",
+    "statistics":  {
+                       "human_review":  {
+                                            "assessed_reviews":  2,
+                                            "count_basis":  "returned_reviews_not_product_population",
+                                            "denominator":  2,
+                                            "irrelevant":  0,
+                                            "relevant":  2,
+                                            "uncertain":  0
+                                        },
+                       "retrieval":  {
+                                         "basis":  "final_query_keyword_matching_in_scoped_local_sample",
+                                         "matched_reviews":  2,
+                                         "returned_reviews":  2,
+                                         "searched_reviews":  14
+                                     }
+                   },
+    "summary":  "Human-confirmed review and final answer; see the AI assistance record for draft usage.",
+    "evidence_review_id":  "ER-445f8910281347cc9900e0c4b9609ffd",
+    "review_number":  14,
+    "reviewed_at":  "2026-11-20T15:22:23.796548+00:00",
+    "review_persisted":  true,
+    "next_step":  {
+                      "policy_version":  "human-evidence-next-step-v1",
+                      "action":  "report_available",
+                      "reason":  "A human-written answer is available within the reviewed sample scope; this does not authorize a business task.",
+                      "decision_basis":  "human_review",
+                      "reviewer_rationale":  "The supplied reviews directly discuss experiences with the pump, with one reviewer liking its convenience and the other reporting a defective pump.",
+                      "clarification_question":  null,
+                      "answer_allowed":  true,
+                      "task_creation_allowed":  false,
+                      "scope":  "returned_evidence_only",
+                      "trace":  [
+                                    "evaluate_evidence_review",
+                                    "report_available"
+                                ]
+                  }
+}

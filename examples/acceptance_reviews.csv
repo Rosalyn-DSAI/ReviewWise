@@ -1,0 +1,4 @@
+﻿product_id,product_name,review_id,review_text,rating
+RWTEST001,Acceptance Test Shampoo,RWTEST-R1,The pump is easy to use and dispenses the right amount.,5
+RWTEST001,Acceptance Test Shampoo,RWTEST-R2,The pump broke after two days and no longer dispenses shampoo.,1
+RWTEST002,Acceptance Test Conditioner,RWTEST-R3,The scent is pleasant and my hair feels soft.,5

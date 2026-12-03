@@ -1,0 +1,148 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="MLP architecture" id="mlp">
+    <mxGraphModel dx="1981" dy="1081" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1080" pageHeight="1070" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=30;fontColor=#173649;fontStyle=1;whiteSpace=wrap;" value="ReviewWise | Multilayer Perceptron Architecture" vertex="1">
+          <mxGeometry height="45" width="1020" x="30" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="sub" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#53636D;fontStyle=0;whiteSpace=wrap;" value="Three independently trained feature configurations · Binary sentiment classification" vertex="1">
+          <mxGeometry height="25" width="1020" x="30" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" parent="1" style="rounded=1;arcSize=3;fillColor=#F3F6F7;strokeColor=#D1DBDF;" value="" vertex="1">
+          <mxGeometry height="300" width="1020" x="30" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p1label" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#315E91;fontStyle=1;whiteSpace=wrap;" value="01  FEATURE REPRESENTATION  /  NOTEBOOK 2" vertex="1">
+          <mxGeometry height="24" width="984" x="48" y="107" as="geometry" />
+        </mxCell>
+        <mxCell id="raw" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#A9B8C0;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;spacing=4;" value="&lt;div style=&quot;font-size:17px;color:#173649&quot;&gt;&lt;b&gt;Cleaned customer review&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="48" width="950" x="65" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="tf" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#A9B8C0;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;spacing=4;" value="&lt;div style=&quot;font-size:17px;color:#173649&quot;&gt;&lt;b&gt;Training-fitted TF-IDF&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35&quot;&gt;Unigrams + bigrams · 20,000 features · Validation/test use fitted transforms&lt;/div&gt;" vertex="1">
+          <mxGeometry height="58" width="950" x="65" y="211" as="geometry" />
+        </mxCell>
+        <mxCell id="a1" edge="1" parent="1" source="raw" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#52616B;strokeWidth=1.8;" target="tf">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="full" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#A9B8C0;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;spacing=4;" value="&lt;div style=&quot;font-size:17px;color:#173649&quot;&gt;&lt;b&gt;Full TF-IDF&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35&quot;&gt;20,000 inputs · No selector&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35&quot;&gt;1,280,194 trainable parameters&lt;/div&gt;" vertex="1">
+          <mxGeometry height="76" width="300" x="65" y="303" as="geometry" />
+        </mxCell>
+        <mxCell id="afull" edge="1" parent="1" source="tf" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#52616B;strokeWidth=1.8;" target="full">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c2" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#A9B8C0;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;spacing=4;" value="&lt;div style=&quot;font-size:17px;color:#173649&quot;&gt;&lt;b&gt;Chi2-2000&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35&quot;&gt;2,000 selected inputs&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35&quot;&gt;128,194 trainable parameters&lt;/div&gt;" vertex="1">
+          <mxGeometry height="76" width="300" x="390" y="303" as="geometry" />
+        </mxCell>
+        <mxCell id="ac2" edge="1" parent="1" source="tf" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#52616B;strokeWidth=1.8;" target="c2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#E6F3F0;strokeColor=#55A89B;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;spacing=4;" value="&lt;div style=&quot;font-size:17px;color:#173649&quot;&gt;&lt;b&gt;Chi2-5000&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35&quot;&gt;5,000 selected inputs&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35&quot;&gt;320,194 trainable parameters&lt;/div&gt;" vertex="1">
+          <mxGeometry height="76" width="300" x="715" y="303" as="geometry" />
+        </mxCell>
+        <mxCell id="ac5" edge="1" parent="1" source="tf" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#52616B;strokeWidth=1.8;" target="c5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" parent="1" style="rounded=1;arcSize=3;fillColor=#F0F4FA;strokeColor=#D1DBDF;" value="" vertex="1">
+          <mxGeometry height="397" width="1020" x="30" y="421" as="geometry" />
+        </mxCell>
+        <mxCell id="p2label" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#315E91;fontStyle=1;whiteSpace=wrap;" value="02  NEURAL NETWORK  /  SAME STRUCTURE, SEPARATE WEIGHTS" vertex="1">
+          <mxGeometry height="24" width="984" x="48" y="428" as="geometry" />
+        </mxCell>
+        <mxCell id="input" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#A9B8C0;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;spacing=4;" value="&lt;div style=&quot;font-size:17px;color:#173649&quot;&gt;&lt;b&gt;Input tensor · [B, d]&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35&quot;&gt;d = 20,000, 2,000 or 5,000; one configuration per model&lt;/div&gt;" vertex="1">
+          <mxGeometry height="56" width="620" x="65" y="461" as="geometry" />
+        </mxCell>
+        <mxCell id="infull" edge="1" parent="1" source="full" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#52616B;strokeWidth=1.8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.782258064516129;entryY=0;entryDx=0;entryDy=0;" target="input">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="215" y="410" />
+              <mxPoint x="550" y="410" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="inc2" edge="1" parent="1" source="c2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#52616B;strokeWidth=1.8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.782258064516129;entryY=0;entryDx=0;entryDy=0;" target="input">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="540" y="410" />
+              <mxPoint x="550" y="410" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="inc5" edge="1" parent="1" source="c5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#52616B;strokeWidth=1.8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.782258064516129;entryY=0;entryDx=0;entryDy=0;" target="input">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="865" y="410" />
+              <mxPoint x="550" y="410" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="linear" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#A9B8C0;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;spacing=4;" value="&lt;div style=&quot;font-size:17px;color:#173649&quot;&gt;&lt;b&gt;Fully connected layer · Linear(d, 64)&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35&quot;&gt;Learn weighted combinations of input features · [B, 64]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="56" width="620" x="65" y="536" as="geometry" />
+        </mxCell>
+        <mxCell id="relu" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#A9B8C0;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;spacing=4;" value="&lt;div style=&quot;font-size:17px;color:#173649&quot;&gt;&lt;b&gt;ReLU activation&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35&quot;&gt;Nonlinear transformation · [B, 64]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="48" width="620" x="65" y="611" as="geometry" />
+        </mxCell>
+        <mxCell id="drop" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#A9B8C0;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;spacing=4;" value="&lt;div style=&quot;font-size:17px;color:#173649&quot;&gt;&lt;b&gt;Dropout · p = 0.3&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35&quot;&gt;Regularization during training; disabled during inference&lt;/div&gt;" vertex="1">
+          <mxGeometry height="48" width="620" x="65" y="678" as="geometry" />
+        </mxCell>
+        <mxCell id="out" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#A9B8C0;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;spacing=4;" value="&lt;div style=&quot;font-size:17px;color:#173649&quot;&gt;&lt;b&gt;Output layer · Linear(64, 2)&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35&quot;&gt;Two raw class logits · [B, 2]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="54" width="620" x="65" y="745" as="geometry" />
+        </mxCell>
+        <mxCell id="inputlinear" edge="1" parent="1" source="input" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#52616B;strokeWidth=1.8;" target="linear">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="linearrelu" edge="1" parent="1" source="linear" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#52616B;strokeWidth=1.8;" target="relu">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="reludrop" edge="1" parent="1" source="relu" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#52616B;strokeWidth=1.8;" target="drop">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dropout" edge="1" parent="1" source="drop" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#52616B;strokeWidth=1.8;" target="out">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="train" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#A9B8C0;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;spacing=4;" value="&lt;div style=&quot;font-size:17px;color:#173649&quot;&gt;&lt;b&gt;Training configuration&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35&quot;&gt;Weighted cross-entropy loss&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35&quot;&gt;Adam · learning rate 0.001&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35&quot;&gt;Batch size 128 · max 10 epochs&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35&quot;&gt;Seed 42&lt;/div&gt;" vertex="1">
+          <mxGeometry height="157" width="305" x="710" y="461" as="geometry" />
+        </mxCell>
+        <mxCell id="valid" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#A9B8C0;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;spacing=4;" value="&lt;div style=&quot;font-size:17px;color:#173649&quot;&gt;&lt;b&gt;Checkpoint selection&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35&quot;&gt;Validation macro-F1&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35&quot;&gt;Patience: 3 epochs&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35&quot;&gt;Minimum improvement: 0.0001&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35&quot;&gt;Restore best weights&lt;/div&gt;" vertex="1">
+          <mxGeometry height="161" width="305" x="710" y="638" as="geometry" />
+        </mxCell>
+        <mxCell id="tv" edge="1" parent="1" source="train" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#52616B;strokeWidth=1.8;" target="valid">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p3" parent="1" style="rounded=1;arcSize=3;fillColor=#F3F6F7;strokeColor=#D1DBDF;" value="" vertex="1">
+          <mxGeometry height="151" width="1020" x="30" y="837" as="geometry" />
+        </mxCell>
+        <mxCell id="p3label" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#315E91;fontStyle=1;whiteSpace=wrap;" value="03  CLASSIFICATION OUTPUT" vertex="1">
+          <mxGeometry height="24" width="984" x="48" y="844" as="geometry" />
+        </mxCell>
+        <mxCell id="decision" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#A9B8C0;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;spacing=4;" value="&lt;div style=&quot;font-size:17px;color:#173649&quot;&gt;&lt;b&gt;Inference decision · argmax of logits&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="45" width="620" x="65" y="875" as="geometry" />
+        </mxCell>
+        <mxCell id="od" edge="1" parent="1" source="out" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#52616B;strokeWidth=1.8;" target="decision">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="neg" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FBECEE;strokeColor=#C44E52;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;spacing=4;" value="&lt;div style=&quot;font-size:17px;color:#C44E52&quot;&gt;&lt;b&gt;Negative (0)&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="38" width="300" x="65" y="938" as="geometry" />
+        </mxCell>
+        <mxCell id="pos" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#E6F3F0;strokeColor=#2A9D8F;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;spacing=4;" value="&lt;div style=&quot;font-size:17px;color:#177E73&quot;&gt;&lt;b&gt;Positive (1)&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="38" width="300" x="385" y="938" as="geometry" />
+        </mxCell>
+        <mxCell id="dn" edge="1" parent="1" source="decision" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#52616B;strokeWidth=1.8;" target="neg">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dp" edge="1" parent="1" source="decision" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#52616B;strokeWidth=1.8;" target="pos">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="selected" parent="1" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#E6F3F0;strokeColor=#55A89B;strokeWidth=1.5;align=center;verticalAlign=middle;fontFamily=Arial;spacing=4;" value="&lt;div style=&quot;font-size:17px;color:#177E73&quot;&gt;&lt;b&gt;Selected: Chi2-5000&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35&quot;&gt;Validation macro-F1: 0.8892&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35&quot;&gt;Best epoch: 9&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#53636D;line-height:1.35&quot;&gt;Saved model used in ReviewWise&lt;/div&gt;" vertex="1">
+          <mxGeometry height="101" width="305" x="710" y="875" as="geometry" />
+        </mxCell>
+        <mxCell id="foot" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#53636D;fontStyle=0;whiteSpace=wrap;" value="B = batch size · d = input features · Cross-entropy consumes raw logits; softmax scores are optional at inference." vertex="1">
+          <mxGeometry height="27" width="1020" x="30" y="1002" as="geometry" />
+        </mxCell>
+        <mxCell id="foot2" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#53636D;fontStyle=0;whiteSpace=wrap;" value="Source: 02_preprocessing_features.ipynb · models/provisional/mlp_comparison.csv" vertex="1">
+          <mxGeometry height="23" width="1020" x="30" y="1030" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

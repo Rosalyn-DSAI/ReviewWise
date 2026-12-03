@@ -1,0 +1,26 @@
+# Python, editor and local secrets
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+.pytest_cache/
+.vscode/*.code-workspace
+
+# Raw Amazon reviews, local ML research outputs and generated application state
+# Review data redistribution requires a separate license/terms review.
+data/raw/
+data/processed/
+data/application/
+
+# Models in provisional/ are intentionally not ignored until an authorized
+# artifact download/release workflow exists. Review model release terms first.
+
+# Local editor state and packaged historical backups
+.vscode/
+*.bak
+*.sqlite3-wal
+*.sqlite3-shm
+backups/

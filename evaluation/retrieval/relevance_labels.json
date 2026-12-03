@@ -1,0 +1,129 @@
+{
+  "annotation_method": "AI-assisted candidate labels reviewed and confirmed by one human reviewer",
+  "label_source": "review_text only",
+  "label_definitions": {
+    "relevant": "The review explicitly provides information that addresses the question.",
+    "irrelevant": "The review does not provide information that addresses the question.",
+    "uncertain": "The review mentions the topic but does not clearly establish information that answers the question."
+  },
+  "metric_policy": {
+    "positive_label": "relevant",
+    "uncertain_policy": "Retain separately; do not count as relevant in the reported metrics.",
+    "scope": "All reviews in the specified local product/source sample."
+  },
+  "queries": [
+    {
+      "query_id": "Q1",
+      "evaluation_role": "development",
+      "parent_asin": "B012Q9NGE4",
+      "source_dataset": "Amazon-Reviews-2023/All_Beauty/reservoir_sample_10000",
+      "question": "Does the shampoo bottle's pump work properly?",
+      "corpus_size": 14,
+      "relevant_source_rows": [
+        2148,
+        6895
+      ],
+      "uncertain_source_rows": [
+        7737
+      ],
+      "irrelevant_source_rows": [
+        5617,
+        7728,
+        6766,
+        5308,
+        4763,
+        3764,
+        8504,
+        6585,
+        7155,
+        2440,
+        3382
+      ],
+      "annotation_notes": [
+        "Row 2148 explicitly describes convenient pump operation.",
+        "Row 6895 reports a defective pump; this is a customer report, not a verified defect.",
+        "Row 7737 describes using several pumps for dosage, which does not establish mechanical performance.",
+        "Row 8504 describes general satisfaction without explicitly evaluating the pump."
+      ]
+    },
+    {
+      "query_id": "Q2",
+      "evaluation_role": "development",
+      "parent_asin": "B012Q9NGE4",
+      "source_dataset": "Amazon-Reviews-2023/All_Beauty/reservoir_sample_10000",
+      "question": "What do customers say about the shampoo's scent?",
+      "corpus_size": 14,
+      "relevant_source_rows": [
+        5617,
+        7728,
+        7737,
+        8504,
+        2148,
+        7155,
+        2440
+      ],
+      "uncertain_source_rows": [],
+      "irrelevant_source_rows": [
+        6766,
+        5308,
+        4763,
+        3764,
+        6585,
+        6895,
+        3382
+      ],
+      "annotation_notes": [
+        "Both favorable and unfavorable scent descriptions are relevant.",
+        "An explicit statement that the product has no smell is relevant."
+      ]
+    },
+    {
+      "query_id": "Q3",
+      "evaluation_role": "additional_product_check_after_tokenization_fix",
+      "parent_asin": "B01M1OFZOG",
+      "source_dataset": "Amazon-Reviews-2023/All_Beauty/reservoir_sample_10000",
+      "question": "Do the curls last?",
+      "corpus_size": 29,
+      "relevant_source_rows": [
+        4210,
+        4525,
+        5999,
+        5877,
+        275,
+        7596,
+        3959
+      ],
+      "uncertain_source_rows": [],
+      "irrelevant_source_rows": [
+        1010,
+        7145,
+        225,
+        8078,
+        9455,
+        5788,
+        8349,
+        1493,
+        9619,
+        2394,
+        7837,
+        3612,
+        1316,
+        6591,
+        898,
+        7045,
+        3995,
+        3697,
+        9451,
+        5396,
+        3706,
+        7637
+      ],
+      "annotation_notes": [
+        "A description of attractive curls alone is not evidence of lasting performance.",
+        "Rows 4525 and 5999 mention additional styling products; their experiences do not isolate the effect of the curling tool.",
+        "Row 275 describes lasting curls as well as a separate device failure.",
+        "Row 7596 describes the hairstyle still looking good the next day."
+      ]
+    }
+  ]
+}

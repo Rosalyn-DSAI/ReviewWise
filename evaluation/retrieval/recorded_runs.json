@@ -1,0 +1,199 @@
+{
+  "endpoint": "GET /products/{parent_asin}/reviews/search",
+  "method": "exact_token_overlap",
+  "score_basis": "number_of_distinct_query_terms_matched",
+  "tie_breaker": "review_id ascending",
+  "limit": 5,
+  "langgraph_retry_used": false,
+  "llm_used": false,
+  "runs": [
+    {
+      "query_id": "Q1",
+      "retriever_version": "baseline",
+      "keywords": [
+        "bottle",
+        "properly",
+        "pump",
+        "s",
+        "shampoo",
+        "work"
+      ],
+      "searched_reviews": 14,
+      "matched_reviews": 8,
+      "returned_reviews": 5,
+      "ranked_source_rows": [
+        2440,
+        2148,
+        6895,
+        7737,
+        3382
+      ],
+      "scores": [
+        3,
+        3,
+        3,
+        3,
+        2
+      ],
+      "ranked_labels": [
+        "irrelevant",
+        "relevant",
+        "relevant",
+        "uncertain",
+        "irrelevant"
+      ],
+      "relevant_returned": 2,
+      "total_relevant": 2,
+      "precision_at_5": 0.4,
+      "recall_at_5": 1.0
+    },
+    {
+      "query_id": "Q1",
+      "retriever_version": "tokenization_fix",
+      "keywords": [
+        "bottle",
+        "properly",
+        "pump",
+        "shampoo",
+        "work"
+      ],
+      "searched_reviews": 14,
+      "matched_reviews": 8,
+      "returned_reviews": 5,
+      "ranked_source_rows": [
+        2440,
+        2148,
+        6895,
+        7737,
+        6585
+      ],
+      "scores": [
+        3,
+        3,
+        3,
+        2,
+        1
+      ],
+      "ranked_labels": [
+        "irrelevant",
+        "relevant",
+        "relevant",
+        "uncertain",
+        "irrelevant"
+      ],
+      "relevant_returned": 2,
+      "total_relevant": 2,
+      "precision_at_5": 0.4,
+      "recall_at_5": 1.0
+    },
+    {
+      "query_id": "Q2",
+      "retriever_version": "baseline",
+      "keywords": [
+        "s",
+        "scent",
+        "shampoo"
+      ],
+      "searched_reviews": 14,
+      "matched_reviews": 9,
+      "returned_reviews": 5,
+      "ranked_source_rows": [
+        7737,
+        2148,
+        3382,
+        6585,
+        2440
+      ],
+      "scores": [
+        3,
+        2,
+        2,
+        1,
+        1
+      ],
+      "ranked_labels": [
+        "relevant",
+        "relevant",
+        "irrelevant",
+        "irrelevant",
+        "relevant"
+      ],
+      "relevant_returned": 3,
+      "total_relevant": 7,
+      "precision_at_5": 0.6,
+      "recall_at_5": 0.42857142857142855
+    },
+    {
+      "query_id": "Q2",
+      "retriever_version": "tokenization_fix",
+      "keywords": [
+        "scent",
+        "shampoo"
+      ],
+      "searched_reviews": 14,
+      "matched_reviews": 9,
+      "returned_reviews": 5,
+      "ranked_source_rows": [
+        2148,
+        7737,
+        6585,
+        2440,
+        5617
+      ],
+      "scores": [
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "ranked_labels": [
+        "relevant",
+        "relevant",
+        "irrelevant",
+        "relevant",
+        "relevant"
+      ],
+      "relevant_returned": 4,
+      "total_relevant": 7,
+      "precision_at_5": 0.8,
+      "recall_at_5": 0.5714285714285714
+    },
+    {
+      "query_id": "Q3",
+      "retriever_version": "tokenization_fix",
+      "keywords": [
+        "curls",
+        "last"
+      ],
+      "searched_reviews": 29,
+      "matched_reviews": 9,
+      "returned_reviews": 5,
+      "ranked_source_rows": [
+        5877,
+        4210,
+        6591,
+        225,
+        7145
+      ],
+      "scores": [
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "ranked_labels": [
+        "relevant",
+        "relevant",
+        "irrelevant",
+        "irrelevant",
+        "irrelevant"
+      ],
+      "relevant_returned": 2,
+      "total_relevant": 7,
+      "precision_at_5": 0.4,
+      "recall_at_5": 0.2857142857142857
+    }
+  ]
+}

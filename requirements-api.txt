@@ -1,0 +1,10 @@
+# ReviewWise API: install from the repository root.
+# Builds on the previously created requirements.txt inference dependencies.
+-r requirements.txt
+fastapi>=0.115,<1
+uvicorn>=0.30,<1
+httpx>=0.27,<1  # For FastAPI TestClient-based tests
+
+# Pin the local LangGraph version verified in the user environment.
+langgraph==1.2.19
+
