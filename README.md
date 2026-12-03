@@ -1,4 +1,4 @@
-# ReviewWise
+# ReviewWise 
 
 **Neural Network-Based Sentiment Analysis and Human-Guided Product Investigation for Decision Support**
 
