@@ -1,4 +1,4 @@
-"""ReviewWise HTTP API for the saved, provisional sentiment classifier.
+"""ReviewWise HTTP API for the saved, provisional sentiment classifier. 
 
 Run from the repository root: python -m uvicorn backend.main:app --reload
 The service loads the existing model once; training does not run in this API.
